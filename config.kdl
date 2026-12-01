@@ -44,3 +44,5 @@ mousebinds {
         bind "Middle" { ContextMenu; }
     }
 }
+show_startup_tips false
+word_separators "{}[]()\"'`,;:*@&="
