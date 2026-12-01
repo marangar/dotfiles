@@ -32,6 +32,9 @@ web_client {
     font "monospace"
 }
 keybinds preset="unlock-first" {
+    scroll {
+        bind "Esc" { ScrollToBottom; SwitchToMode "Locked"; }
+    }
     shared {
         bind "F12"     { GoToNextTab; }
         bind "F11"     { GoToPreviousTab; }
